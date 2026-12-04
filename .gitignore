@@ -3,6 +3,7 @@ dist
 .vercel
 .wrangler
 .dev.vars
+.env
 .env.local
 local.db*
 *.log
